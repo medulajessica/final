@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1320px;
+    min-width: 1200px;
+}
+
+body{
+    font-family: "Jost", sans-serif;
+    font-size: 24px;
+    font-weight:300;
+    color: #282826;
+}
+
+h1{
+    font-family: "Dela Gothic One", sans-serif;
+    font-weight: normal;
+    font-size: 58px;
+    width: 840px;
+    margin-bottom: 24px;
+    margin-top: 0;
+}
+
+h2,h3{
+    font-family: "Jost", sans-serif;
+}
+
+h2{
+    text-align: center;
+    padding-top: 108px;
+    font-weight:900;
+    font-size: 50px;
+    padding-bottom: 40px;
+}
+
+/*NAVEGADOR*/
+
+nav{
+    max-width: 1320px;
+    min-width: 1200px;
+    background-color: #8542E0;
+    height: 108px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+}
+
+.menu ul li{
+    margin-left: 20px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: #282826;
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu ul li a:hover{
+    text-decoration: none;
+    color: #F9F5F2;
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+
+/*FIN NAVEGADOR*/
+
+header{
+    width: 1320px;
+    height: 680px;
+    background-image: url(img/banner.png);
+    background-attachment: scroll;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    margin-top: 108px;
+    padding-left: 100px;
+    padding-top: 200px;
+}
+
+.fondo-ubicacion{
+    width: 1320px;
+    height: 952px;
+    background-attachment: scroll;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    margin-top: 108px;
+}
+
+.fondo-servicios{
+    background-image: url(img/servicio-fondo.png);
+}
+
+.fondo-productos{
+    background-image: url(img/productos-fondo.png);
+    padding: 0 30px;
+}
+
+.fondo-contacto{
+    background-image: url(img/contacto-fondo.png);
+    padding: 0 30px;
+}
+
+span{
+    margin: 400px;
+}
+    
+.flexbox-servicios{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px 20px 0; 
+}
+
+article img{
+    border: 5px solid #282826;
+}
+
+.tarjetas{
+    width: 570px;
+    height: 258px;
+    background-color: #F9F5F2;
+    border: #282826 5px solid;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.disposicion{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 0 40px;
+}
+
+.correo{
+    background-color: #ffffff;
+    width: 461px;
+    height: 60px;
+    color: #c7c7c7;
+    display: inline-block;
+    text-align: center;
+    padding: 10px;
+    margin: 20px 400px;
+    border: #282826 solid 5px;
+    border-radius: 50px;
+}
+
+
+.boton{
+    background-color: #8542E0;
+    padding: 10px 20px;
+    border: 2px solid #282826;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    color:#282826;
+    font-family: "Jost", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.boton:hover{
+    background-color: #FFCD3E;
+    border: 2px solid #282826;
+}
+
+.boton-index{
+    margin-top: 30px;
+}
+
+.boton-servicios{
+    margin-left: 800px;
+}
+
+.boton-productos{
+    margin-top:20px;
+}
+
+.boton-contacto{
+    margin: 0 532px;
+}
+
+.mapa-youtube{
+    height: 290px;
+    border: #282826 solid 5px;
+    display: inline-block;
+    display: inline-flex;
+}
+
+.mapa-youtube-flex{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 200px;
+    margin: 100px 40px 0;
+    justify-content: center;
+}
+
+figcaption{
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+footer{
+    width: 1320px;
+    height: 187px;
+    background-color: #282826;
+}
+
+.pie-flex{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+    padding: 63px 0px;
+}
+
+
+
+
